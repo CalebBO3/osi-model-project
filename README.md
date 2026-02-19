@@ -40,6 +40,7 @@ DNS (website name lookups)
  <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_15_28 PM" src="https://github.com/user-attachments/assets/38e21421-03ef-419f-ba48-eec96a151cfd" />
 
 
+
 Layer 6: Presentation 
 The Presentation layer converts data between the application format and the network format. 
 
@@ -62,6 +63,7 @@ Terminating the session when communication is finished
 <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_25_36 PM" src="https://github.com/user-attachments/assets/9bf8aed6-f01b-456e-a22b-fb78ab7bcabd" />
 
 
+
 Layer 4: Transport
 The Transport layer delivers data between processes on different devices. It handles how data is broken up, sent, and reassembled.
 
@@ -75,6 +77,7 @@ This helps ensure data gets delivered in the correct order and without errors.
 <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_29_50 PM" src="https://github.com/user-attachments/assets/959d28ff-39e6-4905-bdd8-b7db6b683dc5" />
 
 
+
 Layer 3: Network
 The Network layer is responsible for directing data to the correct destination. It uses IP addresses to identify devices on a network.
 
@@ -86,6 +89,7 @@ Choosing the best path for data to travel
 <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_34_43 PM" src="https://github.com/user-attachments/assets/57b02331-4ac4-4273-b024-b21bb60f90b6" />
 
 
+
 Layer 2: Data Link
 The Data Link layer handles communication between devices on the same local network. It ensures data frames are sent to the correct device.
 
@@ -95,6 +99,7 @@ MAC address communication
 Reliable data transfer over Ethernet or fiber connections
 
    <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_41_21 PM" src="https://github.com/user-attachments/assets/d7b28433-a78c-4c2f-be7c-6510f3ad6adb" />
+
 
 
 Layer 1: Physical
@@ -113,6 +118,7 @@ This layer is responsible for the physical connection itself.
 
 Demonstration
 This section demonstrates how the OSI Model is used in real-world IT scenarios. Instead of treating networking issues as one large problem, the OSI Model allows IT professionals to troubleshoot issues by narrowing them down to a specific layer.
+
 
 Scenario 1: Website Will Not Load
 
@@ -134,6 +140,7 @@ Check that the correct ports are open.
 This helps determine whether the issue is application-related or related to data delivery.
 
 
+
 Scenario 2: No Network Connection
 
 Problem: 
@@ -150,6 +157,7 @@ Verify that the link lights are active on the network port.
 Test with a different cable or network port if available.
 
 If the physical connection fails, higher OSI layers will not function.
+
 
 
 Scenario 3: Device Cannot Reach Other Networks
