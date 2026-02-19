@@ -14,13 +14,13 @@ The OSI Model consists of seven layers, and each layer has a specific job. Inste
 
 	The seven layers of the OSI Model are listed below:
 
-7. Application
-6. Presentation
-5. Session
+1. Application
+2. Presentation
+3. Session
 4. Transport
-3. Network
-2. Data Link
-1. Physical
+5. Network
+6. Data Link
+7. Physical
 
 OSI Model Layers Explained
 
