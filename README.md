@@ -46,7 +46,7 @@ The Presentation layer converts data between the application format and the netw
 
 This layer is responsible for:
 Formatting data
-Encrypting data before it is sent
+Encrypting data before it is sent and
 Decrypting data when it is received
 
 <img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 05_21_30 PM" src="https://github.com/user-attachments/assets/465b0470-79a1-47d4-b6e1-49118654a282" />
